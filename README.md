@@ -36,3 +36,5 @@ El panel registra visitas y clics; **no contabiliza pacientes o citas confirmada
 Para detalles técnicos, ver [LEEME_INSTALACION.md](LEEME_INSTALACION.md).
 
 Documentación: https://developers.cloudflare.com/workers/ci-cd/builds/ y https://developers.cloudflare.com/d1/get-started/
+
+<!-- Cloudflare Git Build: iniciar primera compilación del Worker dinámico. -->
