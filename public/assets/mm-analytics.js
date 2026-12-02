@@ -26,6 +26,13 @@
     if(s==='directo'||!s||s===location.hostname)return 'directo';
     return 'otros';
   }
+  function activeSection(){
+    const active=document.querySelector('.tab-content.active');
+    if(!active)return 'inicio';
+    if(active.id==='tab-gestacion')return 'obstetricia';
+    if(active.id==='tab-medico')return 'medicina';
+    return 'inicio';
+  }
   const origen=source();
   function report(type, section='inicio', service='ninguno'){
     const data=JSON.stringify({type, section, source:origen, service});
@@ -37,6 +44,13 @@
       fetch(ENDPOINT,{method:'POST',body:data,headers:{'Content-Type':'text/plain;charset=UTF-8'},keepalive:true,credentials:'same-origin'}).catch(()=>{});
     }catch(e){}
   }
+  function trackGA(eventName, params){
+    try {
+      if(typeof window.gtag==='function'){
+        window.gtag('event', eventName, params||{});
+      }
+    }catch(e){}
+  }
   try {
     if(!sessionStorage.getItem('mm_session_analytics_v5')) {
       sessionStorage.setItem('mm_session_analytics_v5','1');
@@ -44,22 +58,39 @@
     }
   }catch(e){ report('sesion','sitio'); }
   report('visita','inicio');
+  window.addEventListener('mm:calculator_use',function(evt){
+    const d=evt.detail||{};
+    const key=d.id||'ninguno';
+    const section=d.section||'inicio';
+    const toolName=d.name||key;
+    report('herramienta',section,key);
+    trackGA('calculadora_uso',{herramienta:toolName,calculadora_id:key,seccion:section});
+  });
   document.addEventListener('click',function(evt){
     const b=evt.target.closest('button');
     if(!b)return;
     if(b.id==='btnAgendarWA'){
       const select=document.getElementById('agService');
       const key=services[select?.value]||'otros';
-      report('whatsapp',medical.includes(key)?'medicina':key==='otros'?'otros':'obstetricia',key);
+      const section=medical.includes(key)?'medicina':key==='otros'?'otros':'obstetricia';
+      report('whatsapp',section,key);
+      trackGA('whatsapp_click',{origen:'formulario_agendar',servicio_origen:key,seccion:section});
+    }else if(b.id==='btnFloatingWA'){
+      const section=activeSection();
+      report('whatsapp',section,'boton_flotante');
+      trackGA('whatsapp_click',{origen:'boton_flotante',servicio_origen:'boton_flotante',seccion:section});
+    }else if(b.dataset&&b.dataset.waService){
+      const key=b.dataset.waService;
+      const section=b.dataset.waSection||activeSection();
+      const tool=b.dataset.waTool||key;
+      report('whatsapp',section,key);
+      trackGA('whatsapp_click',{origen:'calculadora',servicio_origen:key,herramienta_origen:tool,seccion:section});
     }else if(b.classList.contains('nav-item')){
       const text=(b.textContent||'').trim().toLowerCase();
       const section=/obstetricia/.test(text)?'obstetricia':/medicina/.test(text)?'medicina':'inicio';
       report('seccion',section);
     }else if(b.hasAttribute('onclick')&&(b.getAttribute('onclick')||'').includes('solicitarServicioDirecto')){
       report('solicitud','medicina','sueroterapia');
-    }else if(['btnCalcularGest','btnCheckBP','btnCalcIMC','btnContraccion'].includes(b.id)){
-      const section=b.id==='btnCalcularGest'||b.id==='btnContraccion'?'obstetricia':'medicina';
-      report('herramienta',section);
     }else if((b.textContent||'').includes('Solicitar atención')){
       report('solicitud','inicio');
     }

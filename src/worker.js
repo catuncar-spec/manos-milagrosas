@@ -4,7 +4,7 @@ import { adminHtml } from './panel.js';
 const TYPES = new Set(['sesion','visita','whatsapp','seccion','solicitud','herramienta']);
 const SECTIONS = new Set(['sitio','inicio','medicina','obstetricia','otros']);
 const SOURCES = new Set(['facebook','instagram','tiktok','buscador','directo','otros']);
-const SERVICES = new Set(['ninguno','consulta_medica','sueroterapia','curaciones','adulto_mayor','telemedicina','control_prenatal','lactancia','anticoncepcion','teleobstetricia','otros']);
+const SERVICES = new Set(['ninguno','consulta_medica','sueroterapia','curaciones','adulto_mayor','telemedicina','control_prenatal','lactancia','anticoncepcion','teleobstetricia','boton_flotante','calc_gestacional','monitor_contracciones','eval_presion','calc_imc','otros']);
 const encoder = new TextEncoder();
 const cookieName = 'mm_panel_session';
 const jsonHeaders = {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'};

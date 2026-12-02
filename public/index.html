@@ -3,9 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Manos Milagrosas | Atención Médica y Obstétrica</title>
-<meta name="description" content="Manos Milagrosas: atención médica y obstétrica a domicilio y teleorientación en Lima, Perú.">
+<title>Manos Milagrosas | Atención Médica y Obstétrica a Domicilio y Teleconsulta</title>
+<meta name="description" content="Manos Milagrosas: atención médica y obstétrica exclusivamente a domicilio en Lima y Lima Sur, y teleconsulta para todo el Perú.">
 <meta name="theme-color" content="#0ea5e9">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LM2KJPZ8PQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LM2KJPZ8PQ');
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -27,11 +35,8 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
 @keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 .glass-nav{background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-top:1px solid rgba(0,0,0,.06)}
 .nav-item.active{color:#0284c7}.nav-item.active .nav-indicator{opacity:1;transform:scaleX(1)}
-@keyframes bounceSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
-.scroll-cue-icon{animation:bounceSoft 1.4s ease-in-out infinite}
 .page-shell{width:100%;max-width:1180px;margin:0 auto}
-@media(prefers-reduced-motion:reduce){.scroll-cue-icon{animation:none}}
-@media(max-width:639px){header .page-shell{gap:8px} header h1{max-width:none} header p{max-width:240px} .nav-item{min-width:0} .nav-item span{font-size:10px}}
+@media(max-width:639px){header .page-shell{gap:8px} header h1{max-width:none} header p{max-width:255px} .nav-item{min-width:0} .nav-item span{font-size:10px}}
 </style>
 </head>
 
@@ -46,98 +51,80 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
     <div class="min-w-0">
       <div class="flex items-center gap-1.5">
         <h1 class="font-heading text-sm sm:text-base font-extrabold text-slate-900 leading-tight whitespace-normal">Manos Milagrosas</h1>
-        
       </div>
-      <p class="text-[10px] sm:text-xs text-brand-700 font-semibold tracking-tight leading-snug">Atención médica y obstétrica a domicilio</p>
+      <p class="text-[10px] sm:text-xs text-brand-700 font-semibold tracking-tight leading-snug">A domicilio (Lima / Lima Sur) y teleconsulta</p>
     </div>
   </div>
   <span class="hidden sm:flex text-[11px] font-bold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-full items-center gap-1 shrink-0">
-    <i class="ph-fill ph-map-pin text-roseaccent-500"></i> Lima, Perú
+    <i class="ph-fill ph-map-pin text-roseaccent-500"></i> Lima / Lima Sur • Todo el Perú
   </span>
   </div>
 </header>
 
-<main id="mainContent" class="flex-1 overflow-y-auto pb-32 px-3 sm:px-4 lg:px-6 pt-3.5 space-y-4 page-shell">
+<main id="mainContent" class="flex-1 overflow-y-auto pb-40 sm:pb-44 px-3 sm:px-4 lg:px-6 pt-3.5 space-y-4 page-shell">
 
 <div id="tab-inicio" class="tab-content active space-y-4">
 
   <section class="bg-white rounded-3xl overflow-hidden shadow-soft border border-slate-100">
-    <div class="px-4 sm:px-5 md:px-8 pt-4 sm:pt-6 pb-5 sm:pb-6 bg-gradient-to-br from-white via-sky-50 to-blue-50">
-      <div class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-        <div class="flex flex-col items-center lg:items-start text-center lg:text-left">
-          <img src="assets/logo-oficial-completo.png" alt="Logo oficial de Manos Milagrosas" class="w-44 sm:w-60 lg:w-full lg:max-w-[320px] h-auto object-contain" loading="eager">
-          <span class="mt-2 sm:mt-4 inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-brand-700 bg-white/90 border border-brand-100 px-3 py-1 rounded-full shadow-sm"><i class="ph-fill ph-heartbeat text-roseaccent-500"></i> Atención médica y obstétrica</span>
-          <h2 class="font-heading text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 mt-2 sm:mt-3 leading-tight">Cuidamos lo más importante: tu familia</h2>
-          <p class="text-xs sm:text-sm md:text-base text-slate-600 mt-2 max-w-2xl leading-relaxed">Atención profesional a domicilio y teleorientación, con enfoque humano, cercano y seguro para cada etapa de vida.</p>
-          <div class="hidden sm:grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-5 w-full">
-            <div class="bg-white/90 rounded-2xl border border-slate-100 p-3 text-center shadow-sm"><div class="w-10 h-10 mx-auto rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i class="ph-fill ph-house-line text-lg"></i></div><p class="mt-2 text-xs font-bold text-slate-800">Atención en casa</p><p class="text-[11px] text-slate-500 mt-1">Comodidad y seguridad para tu familia.</p></div>
-            <div class="bg-white/90 rounded-2xl border border-slate-100 p-3 text-center shadow-sm"><div class="w-10 h-10 mx-auto rounded-xl bg-roseaccent-50 text-roseaccent-500 flex items-center justify-center"><i class="ph-fill ph-stethoscope text-lg"></i></div><p class="mt-2 text-xs font-bold text-slate-800">Equipo profesional</p><p class="text-[11px] text-slate-500 mt-1">Médico y obstetra con atención personalizada.</p></div>
-            <div class="bg-white/90 rounded-2xl border border-slate-100 p-3 text-center shadow-sm"><div class="w-10 h-10 mx-auto rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i class="ph-fill ph-whatsapp-logo text-lg"></i></div><p class="mt-2 text-xs font-bold text-slate-800">Respuesta rápida</p><p class="text-[11px] text-slate-500 mt-1">Coordinación directa por WhatsApp.</p></div>
-          </div>
-          <button onclick="document.querySelector('#equipo').scrollIntoView({behavior:'smooth'})" class="flex-1 bg-white text-brand-700 border border-brand-200 font-bold text-sm py-3 rounded-2xl">Conocer al equipo</button>
-          </div>
-          <button onclick="document.querySelector('#equipo').scrollIntoView({behavior:'smooth'})" class="mt-3 sm:mt-5 mx-auto lg:mx-0 flex flex-col items-center lg:items-start justify-center text-center lg:text-left bg-white/95 border border-brand-100 rounded-2xl px-5 py-2.5 sm:py-3 shadow-sm hover:shadow-md transition">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-brand-700">Desliza hacia abajo</span>
-            <span class="text-xs text-slate-500 mt-1">Conoce al equipo, nuestros servicios y herramientas útiles</span>
-            <span class="scroll-cue-icon mt-1 sm:mt-2 w-9 h-9 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center border border-brand-100"><i class="ph-fill ph-arrow-down text-lg"></i></span>
-          </button>
-          <div class="mt-4 sm:mt-5 flex flex-col sm:flex-row gap-2.5 w-full lg:max-w-xl">
-            <button onclick="document.getElementById('agName').focus()" class="flex-1 bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm py-3 rounded-2xl shadow-md">Solicitar atención</button>
-          </div>
-        <div class="hidden lg:grid grid-cols-2 gap-4">
-          <article class="bg-white/90 rounded-3xl p-4 border border-slate-100 shadow-sm flex flex-col">
-            <div class="h-64 rounded-2xl bg-gradient-to-b from-sky-50 to-white overflow-hidden flex items-end justify-center"><img src="assets/fernando-retrato.png" alt="Dr. Fernando Atuncar" class="w-full h-full object-contain object-bottom"></div>
-            <div class="pt-4 text-center"><h3 class="font-heading font-bold text-base text-slate-900">Dr. Fernando Atuncar</h3><p class="text-sm text-brand-700 font-semibold mt-1">Médico</p><p class="text-xs text-slate-500 mt-2">Atención médica y seguimiento familiar.</p></div>
-          </article>
-          <article class="bg-white/90 rounded-3xl p-4 border border-slate-100 shadow-sm flex flex-col mt-8">
-            <div class="h-64 rounded-2xl bg-gradient-to-b from-roseaccent-50 to-white overflow-hidden flex items-end justify-center"><img src="assets/mishel-retrato.png" alt="Obst. Mishel Ayala" class="w-full h-full object-contain object-bottom"></div>
-            <div class="pt-4 text-center"><h3 class="font-heading font-bold text-base text-slate-900">Obst. Mishel Ayala</h3><p class="text-sm text-roseaccent-600 font-semibold mt-1">Obstetra</p><p class="text-xs text-slate-500 mt-2">Atención obstétrica y acompañamiento materno.</p></div>
-          </article>
+    <div class="px-4 sm:px-6 md:px-8 pt-3.5 sm:pt-6 pb-4 sm:pb-6 bg-gradient-to-br from-white via-sky-50 to-blue-50">
+      <div class="flex flex-col items-center text-center max-w-3xl mx-auto">
+        <img src="assets/logo-oficial-completo.png" alt="Logo oficial de Manos Milagrosas" class="w-36 sm:w-52 h-auto object-contain" loading="eager">
+        <span class="mt-2 sm:mt-3 inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-brand-700 bg-white/90 border border-brand-100 px-3 py-1 rounded-full shadow-sm"><i class="ph-fill ph-heartbeat text-roseaccent-500"></i> Atención a domicilio y teleconsulta</span>
+        <h2 class="font-heading text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 mt-2 sm:mt-3 leading-tight">Cuidamos lo más importante: tu familia</h2>
+        <p class="text-xs sm:text-sm md:text-base text-slate-600 mt-1.5 sm:mt-2 max-w-2xl leading-relaxed">Atención médica y obstétrica exclusivamente a domicilio en Lima y Lima Sur, y por teleconsulta para todo el Perú, con enfoque humano, cercano y seguro.</p>
+        <div class="mt-3.5 sm:mt-5 grid grid-cols-2 gap-2 sm:gap-2.5 w-full max-w-md">
+          <button type="button" onclick="irAAgendar()" class="bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm py-2.5 sm:py-3 px-3 sm:px-4 rounded-2xl shadow-md">Solicitar atención</button>
+          <button type="button" onclick="document.querySelector('#equipo').scrollIntoView({behavior:'smooth'})" class="bg-white hover:bg-brand-50 text-brand-700 border border-brand-200 font-bold text-xs sm:text-sm py-2.5 sm:py-3 px-3 sm:px-4 rounded-2xl">Conocer al equipo</button>
+        </div>
+        <div class="hidden sm:grid grid-cols-3 gap-2.5 mt-5 w-full">
+          <div class="bg-white/90 rounded-2xl border border-slate-100 p-3 text-center shadow-sm"><div class="w-10 h-10 mx-auto rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center"><i class="ph-fill ph-house-line text-lg"></i></div><p class="mt-2 text-xs font-bold text-slate-800">A domicilio (Lima / Lima Sur)</p><p class="text-[11px] text-slate-500 mt-1">Comodidad y seguridad en tu hogar.</p></div>
+          <div class="bg-white/90 rounded-2xl border border-slate-100 p-3 text-center shadow-sm"><div class="w-10 h-10 mx-auto rounded-xl bg-roseaccent-50 text-roseaccent-500 flex items-center justify-center"><i class="ph-fill ph-video-camera text-lg"></i></div><p class="mt-2 text-xs font-bold text-slate-800">Teleconsulta (todo el Perú)</p><p class="text-[11px] text-slate-500 mt-1">Atención médica y obstétrica online.</p></div>
+          <div class="bg-white/90 rounded-2xl border border-slate-100 p-3 text-center shadow-sm"><div class="w-10 h-10 mx-auto rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center"><i class="ph-fill ph-whatsapp-logo text-lg"></i></div><p class="mt-2 text-xs font-bold text-slate-800">Respuesta rápida</p><p class="text-[11px] text-slate-500 mt-1">Coordinación directa por WhatsApp.</p></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="equipo" class="bg-white rounded-3xl p-4 shadow-soft border border-slate-100">
-    <div class="flex items-center justify-between mb-3">
+  <section id="equipo" class="bg-white rounded-3xl p-3.5 sm:p-5 shadow-soft border border-slate-100">
+    <div class="flex items-center justify-between gap-2 mb-3">
       <div>
-        <p class="text-[11px] font-bold uppercase tracking-wider text-brand-600">Conócenos</p>
-        <h2 class="font-heading text-lg font-bold text-slate-900">Nuestro equipo</h2>
+        <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-brand-600">Conócenos</p>
+        <h2 class="font-heading text-base sm:text-lg font-bold text-slate-900">Nuestro equipo</h2>
       </div>
-      <span class="text-xs bg-brand-50 text-brand-700 font-semibold px-2 py-1 rounded-xl border border-brand-100">Atención personalizada</span>
+      <span class="text-[10px] sm:text-xs bg-brand-50 text-brand-700 font-semibold px-2.5 py-1 rounded-xl border border-brand-100 shrink-0">Domicilio y teleconsulta</span>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 lg:gap-5">
-      <article class="rounded-2xl overflow-hidden bg-slate-50 border border-slate-100">
-        <div class="h-56 md:h-64 bg-gradient-to-b from-sky-50 to-white flex items-end justify-center overflow-hidden"><img src="assets/fernando-retrato.png" alt="Dr. Fernando Atuncar, médico" class="w-full h-full object-contain object-bottom" loading="lazy"></div>
-        <div class="p-3">
-          <h3 class="font-heading font-bold text-sm text-slate-900">Dr. Fernando Atuncar</h3>
-          <p class="text-[10px] font-semibold text-brand-700 mt-0.5">Médico</p>
-          <p class="text-[10px] text-slate-500 mt-1">Atención médica y seguimiento familiar.</p>
+    <div class="grid grid-cols-2 gap-2.5 sm:gap-4">
+      <article class="rounded-2xl overflow-hidden bg-slate-50 border border-slate-100 flex flex-col">
+        <div class="h-36 sm:h-52 md:h-60 bg-gradient-to-b from-sky-50 to-white flex items-end justify-center overflow-hidden"><img src="assets/fernando-retrato.png" alt="Dr. Fernando Atuncar, médico" class="w-full h-full object-contain object-bottom" loading="lazy"></div>
+        <div class="p-2.5 sm:p-3.5 text-center sm:text-left">
+          <h3 class="font-heading font-bold text-xs sm:text-sm text-slate-900 leading-snug">Dr. Fernando Atuncar</h3>
+          <p class="text-[11px] sm:text-xs font-semibold text-brand-700 mt-0.5">Médico</p>
+          <p class="text-[10px] sm:text-xs text-slate-500 mt-1 leading-snug">Medicina a domicilio y teleconsulta.</p>
         </div>
       </article>
-      <article class="rounded-2xl overflow-hidden bg-slate-50 border border-slate-100">
-        <div class="h-56 md:h-64 bg-gradient-to-b from-roseaccent-50 to-white flex items-end justify-center overflow-hidden"><img src="assets/mishel-retrato.png" alt="Obst. Mishel Ayala, obstetra" class="w-full h-full object-contain object-bottom" loading="lazy"></div>
-        <div class="p-3">
-          <h3 class="font-heading font-bold text-sm text-slate-900">Obst. Mishel Ayala</h3>
-          <p class="text-[10px] font-semibold text-roseaccent-600 mt-0.5">Obstetra</p>
-          <p class="text-[10px] text-slate-500 mt-1">Atención obstétrica y acompañamiento materno.</p>
+      <article class="rounded-2xl overflow-hidden bg-slate-50 border border-slate-100 flex flex-col">
+        <div class="h-36 sm:h-52 md:h-60 bg-gradient-to-b from-roseaccent-50 to-white flex items-end justify-center overflow-hidden"><img src="assets/mishel-retrato.png" alt="Obst. Mishel Ayala, obstetra" class="w-full h-full object-contain object-bottom" loading="lazy"></div>
+        <div class="p-2.5 sm:p-3.5 text-center sm:text-left">
+          <h3 class="font-heading font-bold text-xs sm:text-sm text-slate-900 leading-snug">Obst. Mishel Ayala</h3>
+          <p class="text-[11px] sm:text-xs font-semibold text-roseaccent-600 mt-0.5">Obstetra</p>
+          <p class="text-[10px] sm:text-xs text-slate-500 mt-1 leading-snug">Obstetricia a domicilio y teleconsulta.</p>
         </div>
       </article>
     </div>
   </section>
 
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+  <div class="grid grid-cols-2 gap-2.5">
     <div class="bg-white p-3 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-2.5">
       <div class="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0"><i class="ph-fill ph-house-line text-lg"></i></div>
-      <div class="leading-tight"><h4 class="text-xs font-bold">A Domicilio</h4><p class="text-[10px] text-slate-500">Comodidad en tu hogar</p></div>
+      <div class="leading-tight min-w-0"><h4 class="text-xs font-bold text-slate-900">A Domicilio</h4><p class="text-[10px] text-slate-500">Lima y Lima Sur</p></div>
     </div>
     <div class="bg-white p-3 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-2.5">
       <div class="w-9 h-9 rounded-xl bg-roseaccent-50 text-roseaccent-500 flex items-center justify-center shrink-0"><i class="ph-fill ph-video-camera text-lg"></i></div>
-      <div class="leading-tight"><h4 class="text-xs font-bold">Teleconsulta</h4><p class="text-[10px] text-slate-500">Atención donde estés</p></div>
+      <div class="leading-tight min-w-0"><h4 class="text-xs font-bold text-slate-900">Teleconsulta</h4><p class="text-[10px] text-slate-500">Todo el Perú</p></div>
     </div>
   </div>
 
-  <section class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3.5">
+  <section id="agendar" class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3.5">
     <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
       <div class="flex items-center gap-2"><div class="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center"><i class="ph-fill ph-calendar-check"></i></div><h3 class="font-heading text-sm font-bold">Agendar Atención Inmediata</h3></div>
       <span class="text-[10px] text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full font-semibold">Respuesta rápida</span>
@@ -162,8 +149,8 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
       </select>
     </div>
     <div id="campoOtroServicio" class="hidden"><label class="text-[11px] font-bold text-brand-700 block mb-1">¿Qué necesitas?</label><input id="agOtroTexto" type="text" placeholder="Describe brevemente lo que necesitas" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-brand-300 bg-brand-50/50"></div>
-    <div><label class="text-[11px] font-bold text-slate-600 block mb-1">Distrito / zona:</label><input id="agDistrict" type="text" placeholder="Ej. Lurín, Villa El Salvador, SJM, VMT" class="w-full text-xs font-medium px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500"></div>
-    <button id="btnAgendarWA" class="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-3.5 rounded-2xl text-xs flex items-center justify-center gap-2 shadow-md"><i class="ph-fill ph-whatsapp-logo text-lg"></i>Consultar Disponibilidad por WhatsApp</button>
+    <div><label class="text-[11px] font-bold text-slate-600 block mb-1">Distrito / zona (o ciudad si es teleconsulta):</label><input id="agDistrict" type="text" placeholder="Ej. Lurín, Villa El Salvador, SJM, VMT o ciudad" class="w-full text-xs font-medium px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand-500"></div>
+    <button type="button" id="btnAgendarWA" class="w-full bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-3.5 rounded-2xl text-xs flex items-center justify-center gap-2 shadow-md"><i class="ph-fill ph-whatsapp-logo text-lg"></i>Consultar Disponibilidad por WhatsApp</button>
   </section>
 </div>
 
@@ -171,7 +158,7 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
   <section class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3.5">
     <div class="flex items-center justify-between border-b border-slate-100 pb-2.5"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded-lg bg-pink-50 text-roseaccent-500 flex items-center justify-center"><i class="ph-fill ph-baby"></i></div><div><h3 class="font-heading text-sm font-bold">Calculadora Gestacional</h3><p class="text-[10px] text-slate-400">Regla de Naegele</p></div></div><span class="text-[10px] font-bold text-pink-700 bg-pink-50 px-2 py-0.5 rounded-full">Obstetricia</span></div>
     <div><label class="text-[11px] font-bold block mb-1">Primer día de última regla (FUM):</label><input type="date" id="fumInput" class="w-full text-xs font-semibold px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-50"></div>
-    <button id="btnCalcularGest" class="w-full bg-roseaccent-500 text-white font-bold py-2.5 rounded-xl text-xs">Calcular Semanas y Parto</button>
+    <button type="button" id="btnCalcularGest" class="w-full bg-roseaccent-500 text-white font-bold py-2.5 rounded-xl text-xs">Calcular Semanas y Parto</button>
     <p class="text-[10px] text-slate-500 leading-relaxed">Resultado orientativo basado en el cálculo por FUM y en la regla de Naegele. Debe confirmarse mediante evaluación obstétrica y control prenatal.</p>
     <div id="resGestacionWrapper" class="hidden space-y-3 pt-2">
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -179,14 +166,18 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
         <div class="bg-sky-50 p-3 rounded-2xl border border-sky-100 text-center"><span class="text-[9px] font-bold uppercase text-brand-600 block">Parto Estimado</span><span id="txtFPP" class="font-heading text-xs font-bold block mt-2">--</span><span class="text-[9px] text-brand-600">40 semanas</span></div>
       </div>
       <div class="bg-slate-50 p-3 rounded-2xl border border-slate-200 space-y-1"><div class="flex justify-between text-[11px] font-bold"><span id="txtTrimestre">1er Trimestre</span><span id="txtPercent">0%</span></div><div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden"><div id="barGest" class="bg-gradient-to-r from-brand-500 to-roseaccent-500 h-full" style="width:0%"></div></div><p id="txtConsejo" class="text-[11px] text-slate-600 pt-1"></p></div>
+      <button type="button" id="btnWaGestacion" data-wa-service="calc_gestacional" data-wa-section="obstetricia" data-wa-tool="Calculadora Gestacional" class="w-full bg-[#25D366] hover:bg-[#20bd5a] active:scale-[0.99] transition text-white font-bold py-2.5 px-3.5 rounded-xl text-xs flex items-center justify-center gap-2 shadow-sm"><i class="ph-fill ph-whatsapp-logo text-base"></i><span>Consultar mi resultado por WhatsApp</span></button>
     </div>
   </section>
 
   <section class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3">
     <div class="flex items-center justify-between border-b border-slate-100 pb-2"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded-lg bg-roseaccent-50 text-roseaccent-500 flex items-center justify-center"><i class="ph-fill ph-timer"></i></div><h3 class="font-heading text-sm font-bold">Monitor de Contracciones</h3></div><span class="text-[10px] text-slate-400">Trabajo de parto</span></div>
-    <p class="text-xs text-slate-500">Mide la duración de cada contracción y usa el registro como apoyo para decidir cuándo contactar a tu obstetra o acudir a evaluación.</p>
+    <p class="text-xs text-slate-500">Mide la duración de cada contracción y usa el registro como apoyo para comunicarte con tu obstetra o buscar evaluación de urgencia si corresponde.</p>
     <div class="bg-slate-50 rounded-2xl p-4 text-center border border-slate-100"><div id="timerDisplay" class="font-heading text-3xl font-extrabold">00:00</div><span id="timerStatus" class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block mt-1">Listo para iniciar</span></div>
-    <div class="flex gap-2"><button id="btnContraccion" class="flex-1 bg-roseaccent-500 text-white font-bold py-2.5 rounded-xl text-xs">Iniciar Contracción</button><button id="btnResetTimer" class="px-3 bg-slate-100 text-slate-600 rounded-xl"><i class="ph ph-arrow-counter-clockwise"></i></button></div>
+    <div class="flex gap-2"><button type="button" id="btnContraccion" class="flex-1 bg-roseaccent-500 text-white font-bold py-2.5 rounded-xl text-xs">Iniciar Contracción</button><button type="button" id="btnResetTimer" aria-label="Reiniciar cronómetro" class="px-3 bg-slate-100 text-slate-600 rounded-xl"><i class="ph ph-arrow-counter-clockwise"></i></button></div>
+    <div id="contraccionWaWrapper" class="hidden pt-1">
+      <button type="button" id="btnWaContraccion" data-wa-service="monitor_contracciones" data-wa-section="obstetricia" data-wa-tool="Monitor de Contracciones" class="w-full bg-[#25D366] hover:bg-[#20bd5a] active:scale-[0.99] transition text-white font-bold py-2.5 px-3.5 rounded-xl text-xs flex items-center justify-center gap-2 shadow-sm"><i class="ph-fill ph-whatsapp-logo text-base"></i><span>Consultar este registro por WhatsApp</span></button>
+    </div>
   </section>
 </div>
 
@@ -194,21 +185,29 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
   <section class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3.5">
     <div class="flex items-center justify-between border-b border-slate-100 pb-2.5"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center"><i class="ph-fill ph-heartbeat"></i></div><div><h3 class="font-heading text-sm font-bold">Evaluador de Presión Arterial</h3><p class="text-[10px] text-slate-400">Triaje orientativo</p></div></div><span class="text-[10px] font-bold text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full">Medicina</span></div>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"><div><label class="text-[10px] font-bold text-slate-500 block mb-1">Sistólica:</label><input type="number" id="bpSistolica" placeholder="120" class="w-full text-xs font-semibold px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50"></div><div><label class="text-[10px] font-bold text-slate-500 block mb-1">Diastólica:</label><input type="number" id="bpDiastolica" placeholder="80" class="w-full text-xs font-semibold px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50"></div></div>
-    <button id="btnCheckBP" class="w-full bg-brand-600 text-white font-bold py-2.5 rounded-xl text-xs">Evaluar Categoría</button>
-    <p class="text-[10px] text-slate-500 leading-relaxed">Interpretación referencial para adultos. Si existe embarazo, síntomas de alarma, enfermedad previa o medicación antihipertensiva, se requiere valoración médica.</p><div id="bpResultBox" class="hidden p-3 rounded-2xl text-xs space-y-1 border"></div>
+    <button type="button" id="btnCheckBP" class="w-full bg-brand-600 text-white font-bold py-2.5 rounded-xl text-xs">Evaluar Categoría</button>
+    <p class="text-[10px] text-slate-500 leading-relaxed">Interpretación referencial para adultos. Si existe embarazo, síntomas de alarma, enfermedad previa o medicación antihipertensiva, se requiere valoración médica.</p>
+    <div id="bpResultBox" class="hidden p-3 rounded-2xl text-xs space-y-1 border"></div>
+    <div id="bpWaWrapper" class="hidden pt-1">
+      <button type="button" id="btnWaBP" data-wa-service="eval_presion" data-wa-section="medicina" data-wa-tool="Evaluador de Presión Arterial" class="w-full bg-[#25D366] hover:bg-[#20bd5a] active:scale-[0.99] transition text-white font-bold py-2.5 px-3.5 rounded-xl text-xs flex items-center justify-center gap-2 shadow-sm"><i class="ph-fill ph-whatsapp-logo text-base"></i><span>Consultar mi presión por WhatsApp</span></button>
+    </div>
   </section>
 
   <section class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3">
     <div class="flex items-center justify-between border-b border-slate-100 pb-2"><div class="flex items-center gap-2"><div class="w-7 h-7 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center"><i class="ph-fill ph-drop"></i></div><h3 class="font-heading text-sm font-bold">¿Necesitas Suero EV en Casa?</h3></div><span class="text-[10px] text-sky-600 font-bold bg-sky-50 px-2 py-0.5 rounded-full">Atención profesional</span></div>
     <p class="text-xs text-slate-500 leading-relaxed">Canalización de vía y administración de fluidos o medicamentos únicamente tras valoración y prescripción profesional cuando corresponda.</p>
-    <div class="bg-sky-50 p-3 rounded-2xl border border-sky-100 flex items-center justify-between"><div><p class="text-xs font-bold text-sky-900">Canalización de Vía en Domicilio</p><p class="text-[10px] text-sky-700">Consulta disponibilidad y condiciones</p></div><button onclick="solicitarServicioDirecto('Canalización de Vía y Sueroterapia EV')" class="bg-brand-600 text-white text-[11px] font-bold px-3 py-1.5 rounded-xl">Solicitar</button></div>
+    <div class="bg-sky-50 p-3 rounded-2xl border border-sky-100 flex items-center justify-between gap-2"><div><p class="text-xs font-bold text-sky-900">Canalización de Vía en Domicilio</p><p class="text-[10px] text-sky-700">Consulta disponibilidad y condiciones</p></div><button type="button" id="btnSolicitarSuero" onclick="solicitarServicioDirecto('Colocación de Suero Endovenoso / Hidratación')" class="bg-brand-600 hover:bg-brand-700 text-white text-[11px] font-bold px-3 py-1.5 rounded-xl shrink-0">Solicitar</button></div>
   </section>
 
   <section class="bg-white rounded-3xl p-5 shadow-soft border border-slate-100 space-y-3">
     <div class="flex items-center gap-2 border-b border-slate-100 pb-2"><div class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center"><i class="ph-fill ph-scales"></i></div><h3 class="font-heading text-sm font-bold">Calculadora Nutricional (IMC)</h3></div>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"><div><label class="text-[10px] font-bold text-slate-500 block mb-1">Peso (kg):</label><input type="number" id="imcPeso" placeholder="70" class="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-slate-50"></div><div><label class="text-[10px] font-bold text-slate-500 block mb-1">Talla (cm):</label><input type="number" id="imcTalla" placeholder="168" class="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-slate-50"></div></div>
-    <button id="btnCalcIMC" class="w-full bg-slate-800 text-white font-bold py-2 rounded-xl text-xs">Calcular Índice</button>
-    <p class="text-[10px] text-slate-500 leading-relaxed">El IMC es una referencia inicial y debe interpretarse según contexto clínico, edad, composición corporal y criterio profesional.</p><div id="imcBoxResult" class="hidden p-2.5 rounded-xl text-center text-xs font-bold border"></div>
+    <button type="button" id="btnCalcIMC" class="w-full bg-slate-800 text-white font-bold py-2 rounded-xl text-xs">Calcular Índice</button>
+    <p class="text-[10px] text-slate-500 leading-relaxed">El IMC es una referencia inicial y debe interpretarse según contexto clínico, edad, composición corporal y criterio profesional.</p>
+    <div id="imcBoxResult" class="hidden p-2.5 rounded-xl text-center text-xs font-bold border"></div>
+    <div id="imcWaWrapper" class="hidden pt-1">
+      <button type="button" id="btnWaIMC" data-wa-service="calc_imc" data-wa-section="medicina" data-wa-tool="Calculadora IMC" class="w-full bg-[#25D366] hover:bg-[#20bd5a] active:scale-[0.99] transition text-white font-bold py-2.5 px-3.5 rounded-xl text-xs flex items-center justify-center gap-2 shadow-sm"><i class="ph-fill ph-whatsapp-logo text-base"></i><span>Consultar mi IMC por WhatsApp</span></button>
+    </div>
   </section>
 
   <section class="bg-amber-50 border border-amber-200 rounded-3xl p-4 shadow-sm">
@@ -224,26 +223,45 @@ body{font-family:Inter,sans-serif;-webkit-tap-highlight-color:transparent}
 </div>
 
 <footer class="pt-4 pb-2 text-center space-y-1">
-<p class="text-[10px] text-slate-400 font-medium">© 2026 Manos Milagrosas • Lima, Perú</p>
+<p class="text-[10px] text-slate-400 font-medium">© 2026 Manos Milagrosas • Domicilio en Lima / Lima Sur y Teleconsulta en todo el Perú</p>
 <div class="flex items-center justify-center gap-1.5 text-[11px] text-slate-500"><span>Diseñado y desarrollado por</span><span class="font-heading font-extrabold text-brand-700 tracking-wide bg-brand-50 px-2 py-0.5 rounded-md border border-brand-200/50">Ca.ferat</span></div>
 </footer>
 </main>
 
+<button type="button" id="btnFloatingWA" aria-label="Consultar por WhatsApp" class="fixed bottom-[86px] sm:bottom-[100px] right-3 sm:right-5 z-40 bg-[#25D366]/95 hover:bg-[#1ebe5d] backdrop-blur-sm active:scale-95 transition text-white font-semibold text-[11px] sm:text-xs px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full shadow-md shadow-emerald-600/25 border border-white/40 flex items-center gap-1.5">
+  <i class="ph-fill ph-whatsapp-logo text-sm sm:text-base"></i>
+  <span>Consultar por WhatsApp</span>
+</button>
+
 <nav class="glass-nav fixed bottom-2 sm:bottom-3 left-1/2 -translate-x-1/2 w-[calc(100%-1rem)] max-w-3xl px-3 sm:px-6 py-1.5 sm:py-2.5 flex justify-between items-center z-40 rounded-3xl border border-slate-200 shadow-soft">
-<button class="nav-item active flex-1 flex flex-col items-center gap-1 text-slate-400" onclick="cambiarPestana('inicio',this)"><div class="nav-indicator w-6 h-1 bg-brand-600 rounded-full"></div><i class="ph-fill ph-house text-xl"></i><span class="text-[10px] font-bold">Inicio</span></button>
-<button class="nav-item flex-1 flex flex-col items-center gap-1 text-slate-400" onclick="cambiarPestana('gestacion',this)"><div class="nav-indicator w-6 h-1 bg-brand-600 rounded-full opacity-0 scale-x-0"></div><i class="ph-fill ph-baby text-xl"></i><span class="text-[10px] font-bold">Obstetricia</span></button>
-<button class="nav-item flex-1 flex flex-col items-center gap-1 text-slate-400" onclick="cambiarPestana('medico',this)"><div class="nav-indicator w-6 h-1 bg-brand-600 rounded-full opacity-0 scale-x-0"></div><i class="ph-fill ph-stethoscope text-xl"></i><span class="text-[10px] font-bold">Medicina</span></button>
+<button type="button" class="nav-item active flex-1 flex flex-col items-center gap-1 text-slate-400" onclick="cambiarPestana('inicio',this)"><div class="nav-indicator w-6 h-1 bg-brand-600 rounded-full"></div><i class="ph-fill ph-house text-xl"></i><span class="text-[10px] font-bold">Inicio</span></button>
+<button type="button" class="nav-item flex-1 flex flex-col items-center gap-1 text-slate-400" onclick="cambiarPestana('gestacion',this)"><div class="nav-indicator w-6 h-1 bg-brand-600 rounded-full opacity-0 scale-x-0"></div><i class="ph-fill ph-baby text-xl"></i><span class="text-[10px] font-bold">Obstetricia</span></button>
+<button type="button" class="nav-item flex-1 flex flex-col items-center gap-1 text-slate-400" onclick="cambiarPestana('medico',this)"><div class="nav-indicator w-6 h-1 bg-brand-600 rounded-full opacity-0 scale-x-0"></div><i class="ph-fill ph-stethoscope text-xl"></i><span class="text-[10px] font-bold">Medicina</span></button>
 </nav>
 
 <script>
 const CONFIG={phone:"51914559162"};
 
-function cambiarPestana(tabName,el){
+function abrirWhatsApp(msg){
+ window.open(`https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(msg)}`,'_blank','noopener,noreferrer');
+}
+
+function notificarCalculadora(id,name,section){
+ window.dispatchEvent(new CustomEvent('mm:calculator_use',{detail:{id,name,section}}));
+}
+
+function cambiarPestana(tabName,el,scrollTop=true){
  document.querySelectorAll('.tab-content').forEach(t=>t.classList.remove('active'));
  document.getElementById('tab-'+tabName).classList.add('active');
  document.querySelectorAll('.nav-item').forEach(i=>{i.classList.remove('active');i.querySelector('.nav-indicator').classList.add('opacity-0','scale-x-0')});
  el.classList.add('active');el.querySelector('.nav-indicator').classList.remove('opacity-0','scale-x-0');
- document.querySelector('main').scrollTo({top:0,behavior:'smooth'});
+ if(scrollTop)document.querySelector('main').scrollTo({top:0,behavior:'smooth'});
+}
+
+function irAAgendar(){
+ const sec=document.getElementById('agendar');
+ if(sec)sec.scrollIntoView({behavior:'smooth',block:'start'});
+ setTimeout(()=>{document.getElementById('agName').focus({preventScroll:true});},250);
 }
 
 const agServiceSelect=document.getElementById('agService'),campoOtroServicio=document.getElementById('campoOtroServicio'),agOtroTexto=document.getElementById('agOtroTexto');
@@ -254,63 +272,129 @@ document.getElementById('btnAgendarWA').addEventListener('click',()=>{
  let servicio=agServiceSelect.value;
  const distrito=document.getElementById('agDistrict').value.trim()||'Lima, Perú';
  if(servicio==='Otros'){const d=agOtroTexto.value.trim();servicio=d?`Otro servicio: ${d}`:'Otro servicio (personalizado)'}
- const msg=`Hola *Manos Milagrosas* 🩺🏠\n\nMi nombre es: *${nombre}*\nDeseo solicitar atención para: *${servicio}*\nUbicación / Distrito: *${distrito}*\n\n¿Podrían indicarme disponibilidad y detalles para la visita? Muchas gracias.`;
- window.open(`https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(msg)}`,'_blank');
+ const msg=`Hola *Manos Milagrosas* 🩺🏠\n\nMi nombre es: *${nombre}*\nDeseo solicitar atención para: *${servicio}*\nUbicación / Distrito: *${distrito}*\n\n¿Podrían indicarme disponibilidad y detalles para la atención? Muchas gracias.`;
+ abrirWhatsApp(msg);
+});
+
+document.getElementById('btnFloatingWA').addEventListener('click',()=>{
+ const msg=`Hola *Manos Milagrosas* 🩺🏠\n\nQuisiera consultar disponibilidad para atención médica u obstétrica a domicilio (Lima / Lima Sur) o teleconsulta (todo el Perú).\n\n¿Podrían brindarme información? Muchas gracias.`;
+ abrirWhatsApp(msg);
 });
 
 function solicitarServicioDirecto(nombreServicio){
  agServiceSelect.value=nombreServicio;
- cambiarPestana('inicio',document.querySelectorAll('.nav-item')[0]);
- document.getElementById('agName').focus();
+ agServiceSelect.dispatchEvent(new Event('change'));
+ cambiarPestana('inicio',document.querySelectorAll('.nav-item')[0],false);
+ requestAnimationFrame(()=>irAAgendar());
 }
 
+let lastGestResult=null;
 document.getElementById('btnCalcularGest').addEventListener('click',()=>{
  const val=document.getElementById('fumInput').value;if(!val)return alert('Selecciona la FUM.');
  const fum=new Date(val+'T00:00:00'),hoy=new Date(),diff=Math.floor((hoy-fum)/(86400000));
  if(diff<0||diff>300)return alert('La fecha no corresponde a un embarazo activo.');
  const semanas=Math.floor(diff/7),dias=diff%7,fpp=new Date(fum);fpp.setDate(fpp.getDate()+280);
+ const fppTexto=fpp.toLocaleDateString('es-PE',{day:'2-digit',month:'short',year:'numeric'});
  document.getElementById('txtWeeks').textContent=`${semanas} semanas`;
  document.getElementById('txtDays').textContent=`+ ${dias} días`;
- document.getElementById('txtFPP').textContent=fpp.toLocaleDateString('es-PE',{day:'2-digit',month:'short',year:'numeric'});
+ document.getElementById('txtFPP').textContent=fppTexto;
  const pct=Math.min(100,Math.round(diff/280*100));document.getElementById('barGest').style.width=pct+'%';document.getElementById('txtPercent').textContent=pct+'%';
- let consejo='';
- if(semanas<14){document.getElementById('txtTrimestre').textContent='1er Trimestre (1-13 sem)';consejo='Seguimiento prenatal y suplementación según indicación profesional.'}
- else if(semanas<28){document.getElementById('txtTrimestre').textContent='2do Trimestre (14-27 sem)';consejo='Continuar controles prenatales y estudios indicados según edad gestacional.'}
- else{document.getElementById('txtTrimestre').textContent='3er Trimestre (28-40+ sem)';consejo='Continuar controles, vigilancia de movimientos fetales y preparación para el parto.'}
- document.getElementById('txtConsejo').textContent=consejo;document.getElementById('resGestacionWrapper').classList.remove('hidden');
+ let trimestre='',consejo='';
+ if(semanas<14){trimestre='1er Trimestre (1-13 sem)';consejo='Seguimiento prenatal y suplementación según indicación profesional.'}
+ else if(semanas<28){trimestre='2do Trimestre (14-27 sem)';consejo='Continuar controles prenatales y estudios indicados según edad gestacional.'}
+ else{trimestre='3er Trimestre (28-40+ sem)';consejo='Continuar controles, vigilancia de movimientos fetales y preparación para el parto.'}
+ document.getElementById('txtTrimestre').textContent=trimestre;
+ document.getElementById('txtConsejo').textContent=consejo;
+ document.getElementById('resGestacionWrapper').classList.remove('hidden');
+ lastGestResult={semanas,dias,fppTexto,trimestre};
+ notificarCalculadora('calc_gestacional','Calculadora Gestacional','obstetricia');
 });
 
+document.getElementById('btnWaGestacion').addEventListener('click',()=>{
+ const detalle=lastGestResult
+  ? `• Edad gestacional referencial: *${lastGestResult.semanas} semanas + ${lastGestResult.dias} días* (${lastGestResult.trimestre})\n• Fecha probable de parto: *${lastGestResult.fppTexto}*`
+  : `• Consulta sobre resultado de la Calculadora Gestacional`;
+ const msg=`Hola *Manos Milagrosas* 🤰🩺\n\nAcabo de usar la *Calculadora Gestacional* en su web:\n${detalle}\n\nQuisiera consultar sobre control prenatal a domicilio (Lima / Lima Sur) o teleconsulta obstétrica (todo el Perú). Muchas gracias.`;
+ abrirWhatsApp(msg);
+});
+
+let lastBpResult=null;
 document.getElementById('btnCheckBP').addEventListener('click',()=>{
  const s=Number(document.getElementById('bpSistolica').value),d=Number(document.getElementById('bpDiastolica').value),b=document.getElementById('bpResultBox');
  if(!s||!d)return alert('Ingresa ambos valores de presión.');
  b.className='p-3 rounded-2xl text-xs space-y-1 border';
- if(s<120&&d<80){b.classList.add('bg-emerald-50','border-emerald-200','text-emerald-900');b.innerHTML=`<b>Presión dentro de rango normal (${s}/${d} mmHg).</b> Resultado orientativo.`}
- else if((s>=120&&s<=129)&&d<80){b.classList.add('bg-amber-50','border-amber-200','text-amber-900');b.innerHTML=`<b>Presión elevada (${s}/${d} mmHg).</b> Repite la medición en reposo y considera evaluación clínica.`}
- else if((s>=130&&s<=139)||(d>=80&&d<=89)){b.classList.add('bg-amber-50','border-amber-200','text-amber-900');b.innerHTML=`<b>Presión arterial elevada (${s}/${d} mmHg).</b> Requiere valoración clínica y confirmación con mediciones adecuadas.`}
- else{b.classList.add('bg-rose-50','border-rose-200','text-rose-900');b.innerHTML=`<b>Presión arterial marcadamente elevada (${s}/${d} mmHg).</b> Si existen síntomas de alarma o se trata de una gestante, buscar evaluación médica urgente.`}
+ let categoria='';
+ if(s<120&&d<80){categoria='Presión dentro de rango normal';b.classList.add('bg-emerald-50','border-emerald-200','text-emerald-900');b.innerHTML=`<b>${categoria} (${s}/${d} mmHg).</b> Resultado orientativo.`}
+ else if((s>=120&&s<=129)&&d<80){categoria='Presión elevada';b.classList.add('bg-amber-50','border-amber-200','text-amber-900');b.innerHTML=`<b>${categoria} (${s}/${d} mmHg).</b> Repite la medición en reposo y considera evaluación clínica.`}
+ else if((s>=130&&s<=139)||(d>=80&&d<=89)){categoria='Presión arterial elevada';b.classList.add('bg-amber-50','border-amber-200','text-amber-900');b.innerHTML=`<b>${categoria} (${s}/${d} mmHg).</b> Requiere valoración clínica y confirmación con mediciones adecuadas.`}
+ else{categoria='Presión arterial marcadamente elevada';b.classList.add('bg-rose-50','border-rose-200','text-rose-900');b.innerHTML=`<b>${categoria} (${s}/${d} mmHg).</b> Si existen síntomas de alarma o se trata de una gestante, buscar evaluación médica urgente.`}
  b.classList.remove('hidden');
+ document.getElementById('bpWaWrapper').classList.remove('hidden');
+ lastBpResult={s,d,categoria};
+ notificarCalculadora('eval_presion','Evaluador de Presión Arterial','medicina');
 });
 
-let timerRef=null,secCount=0,timingActive=false;
+document.getElementById('btnWaBP').addEventListener('click',()=>{
+ const detalle=lastBpResult
+  ? `• Lectura ingresada: *${lastBpResult.s}/${lastBpResult.d} mmHg* (${lastBpResult.categoria})`
+  : `• Consulta sobre resultado del Evaluador de Presión Arterial`;
+ const msg=`Hola *Manos Milagrosas* 🩺❤️\n\nAcabo de usar el *Evaluador de Presión Arterial* en su web:\n${detalle}\n\nQuisiera consultar para una valoración médica a domicilio (Lima / Lima Sur) o teleconsulta (todo el Perú). Muchas gracias.`;
+ abrirWhatsApp(msg);
+});
+
+let timerRef=null,secCount=0,timingActive=false,lastContractionSec=0;
 document.getElementById('btnContraccion').addEventListener('click',e=>{
  const disp=document.getElementById('timerDisplay'),status=document.getElementById('timerStatus');
- if(!timingActive){timingActive=true;secCount=0;e.target.textContent='Detener y Registrar';e.target.classList.replace('bg-roseaccent-500','bg-slate-900');status.textContent='Contracción en curso...';timerRef=setInterval(()=>{secCount++;disp.textContent=String(Math.floor(secCount/60)).padStart(2,'0')+':'+String(secCount%60).padStart(2,'0')},1000)}
- else{clearInterval(timerRef);timingActive=false;e.target.textContent='Iniciar Nueva Contracción';e.target.classList.replace('bg-slate-900','bg-roseaccent-500');status.textContent=`Duración registrada: ${secCount} seg`;}
+ if(!timingActive){
+  timingActive=true;secCount=0;disp.textContent='00:00';
+  e.target.textContent='Detener y Registrar';e.target.classList.replace('bg-roseaccent-500','bg-slate-900');
+  status.textContent='Contracción en curso...';
+  notificarCalculadora('monitor_contracciones','Monitor de Contracciones','obstetricia');
+  timerRef=setInterval(()=>{secCount++;disp.textContent=String(Math.floor(secCount/60)).padStart(2,'0')+':'+String(secCount%60).padStart(2,'0')},1000);
+ }else{
+  clearInterval(timerRef);timingActive=false;lastContractionSec=secCount;
+  e.target.textContent='Iniciar Nueva Contracción';e.target.classList.replace('bg-slate-900','bg-roseaccent-500');
+  status.textContent=`Duración registrada: ${secCount} seg`;
+  document.getElementById('contraccionWaWrapper').classList.remove('hidden');
+ }
 });
 document.getElementById('btnResetTimer').addEventListener('click',()=>{
- clearInterval(timerRef);timingActive=false;secCount=0;document.getElementById('timerDisplay').textContent='00:00';document.getElementById('timerStatus').textContent='Listo para iniciar';
+ clearInterval(timerRef);timingActive=false;secCount=0;lastContractionSec=0;
+ document.getElementById('timerDisplay').textContent='00:00';document.getElementById('timerStatus').textContent='Listo para iniciar';
  const b=document.getElementById('btnContraccion');b.textContent='Iniciar Contracción';b.classList.replace('bg-slate-900','bg-roseaccent-500');
+ document.getElementById('contraccionWaWrapper').classList.add('hidden');
+});
+document.getElementById('btnWaContraccion').addEventListener('click',()=>{
+ const mins=Math.floor(lastContractionSec/60),secs=lastContractionSec%60;
+ const duracion=mins>0?`${mins} min ${secs} seg`:(lastContractionSec>0?`${lastContractionSec} seg`:'menos de 1 seg');
+ const msg=`Hola *Manos Milagrosas* 🤰⏱️\n\nAcabo de usar el *Monitor de Contracciones* en su web y registré una contracción de *${duracion}*.\n\nQuisiera recibir orientación obstétrica por teleconsulta (todo el Perú) o consultar disponibilidad a domicilio (Lima / Lima Sur). Muchas gracias.`;
+ abrirWhatsApp(msg);
 });
 
+let lastImcResult=null;
 document.getElementById('btnCalcIMC').addEventListener('click',()=>{
  const p=parseFloat(document.getElementById('imcPeso').value),t=parseFloat(document.getElementById('imcTalla').value),r=document.getElementById('imcBoxResult');
  if(!p||!t)return alert('Ingresa peso y talla.');
- const imc=(p/((t/100)**2)).toFixed(1);r.className='p-2.5 rounded-xl text-center text-xs font-bold border';
- if(imc<18.5){r.classList.add('bg-sky-50','border-sky-200','text-sky-800');r.textContent=`IMC: ${imc} — Bajo peso`}
- else if(imc<25){r.classList.add('bg-emerald-50','border-emerald-200','text-emerald-800');r.textContent=`IMC: ${imc} — Rango normal`}
- else if(imc<30){r.classList.add('bg-amber-50','border-amber-200','text-amber-800');r.textContent=`IMC: ${imc} — Sobrepeso`}
- else{r.classList.add('bg-rose-50','border-rose-200','text-rose-800');r.textContent=`IMC: ${imc} — Obesidad`}
+ const imcNum=p/((t/100)**2),imc=imcNum.toFixed(1);
+ r.className='p-2.5 rounded-xl text-center text-xs font-bold border';
+ let categoria='';
+ if(imcNum<18.5){categoria='Bajo peso';r.classList.add('bg-sky-50','border-sky-200','text-sky-800')}
+ else if(imcNum<25){categoria='Rango normal';r.classList.add('bg-emerald-50','border-emerald-200','text-emerald-800')}
+ else if(imcNum<30){categoria='Sobrepeso';r.classList.add('bg-amber-50','border-amber-200','text-amber-800')}
+ else{categoria='Obesidad';r.classList.add('bg-rose-50','border-rose-200','text-rose-800')}
+ r.textContent=`IMC: ${imc} — ${categoria}`;
  r.classList.remove('hidden');
+ document.getElementById('imcWaWrapper').classList.remove('hidden');
+ lastImcResult={imc,categoria};
+ notificarCalculadora('calc_imc','Calculadora IMC','medicina');
+});
+
+document.getElementById('btnWaIMC').addEventListener('click',()=>{
+ const detalle=lastImcResult
+  ? `• Resultado referencial: *IMC ${lastImcResult.imc} (${lastImcResult.categoria})*`
+  : `• Consulta sobre resultado de la Calculadora IMC`;
+ const msg=`Hola *Manos Milagrosas* 🩺⚖️\n\nAcabo de usar la *Calculadora Nutricional (IMC)* en su web:\n${detalle}\n\nQuisiera solicitar una consulta médica a domicilio (Lima / Lima Sur) o teleconsulta (todo el Perú) para orientación profesional. Muchas gracias.`;
+ abrirWhatsApp(msg);
 });
 </script>
 <script defer src="/assets/mm-analytics.js"></script>

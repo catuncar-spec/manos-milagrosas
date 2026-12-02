@@ -35,12 +35,12 @@ h1{font-size:26px;margin:4px 0 6px}h2{font-size:18px;margin:0 0 12px}p{line-heig
 <div class="card stat"><div class="label">Clics por 100 visitas</div><strong id="rate">0%</strong><small>Clics / visitas</small></div></div>
 <div class="grid"><section class="card"><h2>Evolución diaria de visitas</h2><div class="series" id="series" aria-label="Visitas por fecha"></div><div class="axis"><span id="dateFirst">—</span><span id="dateLast">—</span></div></section>
 <section class="card"><h2>¿Desde dónde llegan?</h2><div id="sources"></div></section></div>
-<div class="grid"><section class="card"><h2>Servicios que generan clics en WhatsApp</h2><div id="services"></div></section>
+<div class="grid"><section class="card"><h2>Servicios y accesos que generan clics en WhatsApp</h2><div id="services"></div></section>
 <section class="card"><h2>Interacción con las secciones</h2><div id="sections"></div></section></div>
 <div class="note">Se recopilan únicamente contadores anónimos de interacción. No se guardan nombres, teléfonos, direcciones, síntomas ni datos clínicos. Las cifras comienzan desde la instalación del sistema; los clics en WhatsApp no confirman citas ni pacientes atendidos.</div></section>
 </main><script>
 const $=id=>document.getElementById(id);
-const labels={facebook:'Facebook',instagram:'Instagram',tiktok:'TikTok',buscador:'Buscadores',directo:'Directo',otros:'Otros',inicio:'Inicio',medicina:'Medicina',obstetricia:'Obstetricia',consulta_medica:'Consulta médica',sueroterapia:'Suero EV',curaciones:'Inyectables y curaciones',adulto_mayor:'Adulto mayor',telemedicina:'Teleconsulta médica',control_prenatal:'Control prenatal',lactancia:'Lactancia y posparto',anticoncepcion:'Anticoncepción',teleobstetricia:'Teleconsulta obstétrica'};
+const labels={facebook:'Facebook',instagram:'Instagram',tiktok:'TikTok',buscador:'Buscadores',directo:'Directo',otros:'Otros',inicio:'Inicio',medicina:'Medicina',obstetricia:'Obstetricia',consulta_medica:'Consulta médica',sueroterapia:'Suero EV',curaciones:'Inyectables y curaciones',adulto_mayor:'Adulto mayor',telemedicina:'Teleconsulta médica',control_prenatal:'Control prenatal',lactancia:'Lactancia y posparto',anticoncepcion:'Anticoncepción',teleobstetricia:'Teleconsulta obstétrica',boton_flotante:'WhatsApp flotante',calc_gestacional:'Calc. Gestacional',monitor_contracciones:'Monitor Contracciones',eval_presion:'Presión Arterial',calc_imc:'Calculadora IMC'};
 const format=n=>new Intl.NumberFormat('es-PE').format(n);
 function group(rows,key,type){const o={};rows.filter(r=>r.type===type).forEach(r=>o[r[key]]=(o[r[key]]||0)+Number(r.total));return Object.entries(o).sort((a,b)=>b[1]-a[1]);}
 function rowsIn(container,data){container.replaceChildren();if(!data.length){const p=document.createElement('p');p.textContent='Sin registros todavía';container.append(p);return;}
